@@ -667,7 +667,7 @@ section{
 }
 
 .logo img{
-    width:90px;
+    width:60px;
 }
 
 .menu-toggle{
@@ -686,9 +686,10 @@ section{
     display:none;
     flex-direction:column;
     align-items:center;
-    padding:30px 0;
     gap:20px;
+    padding:30px 0;
     box-shadow:0 8px 20px rgba(0,0,0,.3);
+    z-index:999;
 }
 
 .nav-links.active{
@@ -706,49 +707,56 @@ section{
 .hero{
     display:flex;
     flex-direction:column-reverse;
+    align-items:center;
+    justify-content:center;
     text-align:center;
-    gap:40px;
-}
-.hero{
-    padding-top:140px;
-    padding-bottom:70px;
+    gap:35px;
+    padding-top:550px;
+    padding-bottom:350px;
 }
 
-.hero-buttons{
-    margin-bottom:20px;
+.hero-text{
+    width:100%;
+    max-width:550px;
+    margin:auto;
 }
+
 .hero-text h1{
-    font-size:52px;
+    font-size:42px;
+    line-height:1.2;
 }
 
 .hero-text h2{
     font-size:28px;
+    line-height:1.4;
 }
 
 .hero-text p{
     font-size:17px;
+    line-height:1.8;
+    margin:20px auto;
 }
 
 .hero-buttons{
     display:flex;
     flex-direction:column;
+    align-items:center;
     gap:15px;
+    margin-top:10px;
+    margin-bottom: 200px;
 }
 
 .hero-buttons a{
-    width:100%;
-    text-align:center;
-}
-.hero-image{
-    margin-top:20px;
+    width:240px;
 }
 
 .hero-image img{
-    width: 300px;
-    height: auto;
-    max-width:100%;
+    width:280px;
+    max-width:300%;
+    height:auto;
     display:block;
-    margin:0 auto;
+    margin:auto;
+
 }
 
 /* ===================
@@ -757,27 +765,28 @@ section{
 
 .stats-container{
     display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:20px;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
 }
 
 .stat-card{
-    padding:25px;
+    padding:20px 15px;
 }
 
 .stat-card h2{
-    font-size:34px;
+    font-size:32px;
 }
 
 /* ===================
    ABOUT
 =================== */
-.about-container{
+
+.about-content{
     display:flex;
     flex-direction:column;
     align-items:center;
-    text-align:center;
     gap:30px;
+    text-align:center;
 }
 
 .about-image{
@@ -787,25 +796,25 @@ section{
 }
 
 .about-image img{
-    width:260px;
-    max-width:150%;
-    height:50;
-    border-radius:20px;
+    width:240px;
+    max-width:100%;
+    height:auto;
 }
 
 .about-text{
     width:100%;
-    text-align:center;
+    margin:0 auto;
 }
 
 .about-text h2{
-    font-size:2.2rem;
+    font-size:2rem;
     margin-bottom:20px;
 }
 
 .about-text p{
-    font-size:1rem;
-    line-height:1.9;
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:20px;
 }
 
 /* ===================
@@ -819,7 +828,7 @@ section{
 }
 
 .service-card{
-    padding:30px;
+    padding:30px 25px;
 }
 
 /* ===================
@@ -834,6 +843,7 @@ section{
 
 .portfolio-card img{
     width:100%;
+    display:block;
 }
 
 /* ===================
@@ -865,10 +875,7 @@ section{
 }
 
 .contact-form input,
-.contact-form textarea{
-    width:100%;
-}
-
+.contact-form textarea,
 .contact-form button{
     width:100%;
 }
@@ -884,6 +891,7 @@ section{
 .footer-content{
     display:flex;
     flex-direction:column;
+    align-items:center;
     gap:20px;
 }
 
@@ -892,7 +900,7 @@ section{
 }
 
 }
+
 html{
     scroll-behavior:smooth;
 }
-

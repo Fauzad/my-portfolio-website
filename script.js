@@ -1,45 +1,4 @@
-const words = [
-    "Video Editor & Web Developer",
-];
 
-let wordIndex = 0;
-let letterIndex = 0;
-let currentWord = "";
-let isDeleting = false;
-
-function typeEffect() {
-
-    currentWord = words[wordIndex];
-
-    if (!isDeleting) {
-        letterIndex++;
-    } else {
-        letterIndex--;
-    }
-
-    document.getElementById("typing").textContent =
-        currentWord.substring(0, letterIndex);
-
-    let speed = isDeleting ? 70 : 120;
-
-    if (!isDeleting && letterIndex === currentWord.length) {
-        speed = 1500;
-        isDeleting = true;
-    }
-
-    if (isDeleting && letterIndex === 0) {
-        isDeleting = false;
-        wordIndex++;
-
-        if (wordIndex === words.length) {
-            wordIndex = 0;
-        }
-    }
-
-    setTimeout(typeEffect, speed);
-}
-
-typeEffect();
 
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
